@@ -1,0 +1,41 @@
+{
+ "kafka": "4.4.0",
+ "wells": 6,
+ "readings": 86400,
+ "sent": 88157,
+ "sent_twice": 1757,
+ "out_of_order": 4160,
+ "held_back": 600,
+ "send_seconds": 0.37,
+ "reader_runs": [
+  [
+   9,
+   ""
+  ],
+  [
+   9,
+   ""
+  ],
+  [
+   0,
+   "{\"read\": 18157, \"seconds\": 1.13}"
+  ]
+ ],
+ "counts": {
+  "ok": 85800,
+  "duplicate": 1746,
+  "late": 611
+ },
+ "late": {
+  "WELL-00001": 610,
+  "WELL-00003": 1
+ },
+ "minutes": 1444,
+ "identical": 1434,
+ "minutes_with_late_data": 11,
+ "wrong_without_reason": 0,
+ "repair": {
+  "minutes_repaired": 11
+ },
+ "identical_after_repair": 1444
+}

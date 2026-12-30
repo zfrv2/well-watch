@@ -1,0 +1,8 @@
+*.db
+*.gguf
+*.npy
+*.parquet
+.pytest_cache/
+.venv/
+__pycache__/
+data/
