@@ -14,6 +14,8 @@ The first number looks great and means nothing. Only the tests on new wells answ
 
 At about two false alarms per well and day, the model finds 76 of 107 recorded events, and a simple limit finds 50. Nearly all of that advantage comes from one slow event, scale in the valve (28 of 36 against 0). For sudden events the simple limit is as good or better. See the [model card](MODEL_CARD.md).
 
+![Design for a real site](docs/design.svg)
+
 ## Data quality comes first
 - 4 of 27 sensors are empty in every file.
 - The pressure gauge deep in the well does not move in 652 of 827 files (79%).
@@ -31,6 +33,9 @@ python model.py out                       # writes results.json
 pytest stream/test_windows.py               # three quick tests, no broker needed
 python stream/test_stream.py localhost:9092 ../3W/dataset    # needs a running Kafka broker
 ```
+
+## Read more
+[Decisions](docs/decisions.md): what was chosen, what was given up, what would change it. [Way to production](docs/production.md): design step by step, size, six quality pillars.
 
 ## Limits
 The alarm settings were chosen after seeing the scores. Several recordings can belong to one event. There are only 169 days of normal operation. Events 3 and 4 are left out, because they have no normal period.
